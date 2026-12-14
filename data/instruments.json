@@ -1,0 +1,261 @@
+{
+  "chromatic": {
+    "name": "Cromático (Universal)",
+    "autoDetect": true,
+    "strings": []
+  },
+  "guitar_standard": {
+    "name": "Violão / Guitarra (Padrão E)",
+    "autoDetect": true,
+    "strings": [
+      { "string": 6, "note": "E2", "freq": 82.41 },
+      { "string": 5, "note": "A2", "freq": 110.00 },
+      { "string": 4, "note": "D3", "freq": 146.83 },
+      { "string": 3, "note": "G3", "freq": 196.00 },
+      { "string": 2, "note": "B3", "freq": 246.94 },
+      { "string": 1, "note": "E4", "freq": 329.63 }
+    ]
+  },
+  "guitar_half_step_down": {
+    "name": "Violão / Guitarra (Meio Tom Abaixo - Eb)",
+    "autoDetect": true,
+    "strings": [
+      { "string": 6, "note": "D#2", "freq": 77.78 },
+      { "string": 5, "note": "G#2", "freq": 103.83 },
+      { "string": 4, "note": "C#3", "freq": 138.59 },
+      { "string": 3, "note": "F#3", "freq": 185.00 },
+      { "string": 2, "note": "A#3", "freq": 233.08 },
+      { "string": 1, "note": "D#4", "freq": 311.13 }
+    ]
+  },
+  "guitar_drop_d": {
+    "name": "Violão / Guitarra (Drop D)",
+    "autoDetect": true,
+    "strings": [
+      { "string": 6, "note": "D2", "freq": 73.42 },
+      { "string": 5, "note": "A2", "freq": 110.00 },
+      { "string": 4, "note": "D3", "freq": 146.83 },
+      { "string": 3, "note": "G3", "freq": 196.00 },
+      { "string": 2, "note": "B3", "freq": 246.94 },
+      { "string": 1, "note": "E4", "freq": 329.63 }
+    ]
+  },
+  "guitar_open_g": {
+    "name": "Violão / Guitarra (Open G - DGDGBD)",
+    "autoDetect": true,
+    "strings": [
+      { "string": 6, "note": "D2", "freq": 73.42 },
+      { "string": 5, "note": "G2", "freq": 98.00 },
+      { "string": 4, "note": "D3", "freq": 146.83 },
+      { "string": 3, "note": "G3", "freq": 196.00 },
+      { "string": 2, "note": "B3", "freq": 246.94 },
+      { "string": 1, "note": "D4", "freq": 293.66 }
+    ]
+  },
+  "guitar_open_d": {
+    "name": "Violão / Guitarra (Open D - DADF#AD)",
+    "autoDetect": true,
+    "strings": [
+      { "string": 6, "note": "D2", "freq": 73.42 },
+      { "string": 5, "note": "A2", "freq": 110.00 },
+      { "string": 4, "note": "D3", "freq": 146.83 },
+      { "string": 3, "note": "F#3", "freq": 185.00 },
+      { "string": 2, "note": "A3", "freq": 220.00 },
+      { "string": 1, "note": "D4", "freq": 293.66 }
+    ]
+  },
+  "guitar_dadgad": {
+    "name": "Violão / Guitarra (DADGAD - Céltica)",
+    "autoDetect": true,
+    "strings": [
+      { "string": 6, "note": "D2", "freq": 73.42 },
+      { "string": 5, "note": "A2", "freq": 110.00 },
+      { "string": 4, "note": "D3", "freq": 146.83 },
+      { "string": 3, "note": "G3", "freq": 196.00 },
+      { "string": 2, "note": "A3", "freq": 220.00 },
+      { "string": 1, "note": "D4", "freq": 293.66 }
+    ]
+  },
+  "guitar_7_brazil": {
+    "name": "Violão 7 Cordas (Choro/Samba - C2)",
+    "autoDetect": true,
+    "strings": [
+      { "string": 7, "note": "C2", "freq": 65.41 },
+      { "string": 6, "note": "E2", "freq": 82.41 },
+      { "string": 5, "note": "A2", "freq": 110.00 },
+      { "string": 4, "note": "D3", "freq": 146.83 },
+      { "string": 3, "note": "G3", "freq": 196.00 },
+      { "string": 2, "note": "B3", "freq": 246.94 },
+      { "string": 1, "note": "E4", "freq": 329.63 }
+    ]
+  },
+  "guitar_7_standard": {
+    "name": "Guitarra / Violão 7 Cordas (Padrão B1)",
+    "autoDetect": true,
+    "strings": [
+      { "string": 7, "note": "B1", "freq": 61.74 },
+      { "string": 6, "note": "E2", "freq": 82.41 },
+      { "string": 5, "note": "A2", "freq": 110.00 },
+      { "string": 4, "note": "D3", "freq": 146.83 },
+      { "string": 3, "note": "G3", "freq": 196.00 },
+      { "string": 2, "note": "B3", "freq": 246.94 },
+      { "string": 1, "note": "E4", "freq": 329.63 }
+    ]
+  },
+  "viola_cebolao_d": {
+    "name": "Viola Caipira (Cebolão em Ré - D)",
+    "autoDetect": true,
+    "strings": [
+      { "string": 5, "note": "A3", "freq": 220.00 },
+      { "string": 4, "note": "D4", "freq": 293.66 },
+      { "string": 3, "note": "F#4", "freq": 369.99 },
+      { "string": 2, "note": "A4", "freq": 440.00 },
+      { "string": 1, "note": "D5", "freq": 587.33 }
+    ]
+  },
+  "viola_cebolao_e": {
+    "name": "Viola Caipira (Cebolão em Mi - E)",
+    "autoDetect": true,
+    "strings": [
+      { "string": 5, "note": "B3", "freq": 246.94 },
+      { "string": 4, "note": "E4", "freq": 329.63 },
+      { "string": 3, "note": "G#4", "freq": 415.30 },
+      { "string": 2, "note": "B4", "freq": 493.88 },
+      { "string": 1, "note": "E5", "freq": 659.25 }
+    ]
+  },
+  "viola_rio_abaixo": {
+    "name": "Viola Caipira (Rio Abaixo - G)",
+    "autoDetect": true,
+    "strings": [
+      { "string": 5, "note": "G3", "freq": 196.00 },
+      { "string": 4, "note": "D4", "freq": 293.66 },
+      { "string": 3, "note": "G4", "freq": 392.00 },
+      { "string": 2, "note": "B4", "freq": 493.88 },
+      { "string": 1, "note": "D5", "freq": 587.33 }
+    ]
+  },
+  "violin": {
+    "name": "Violino (Padrão)",
+    "autoDetect": true,
+    "strings": [
+      { "string": 4, "note": "G3", "freq": 196.00 },
+      { "string": 3, "note": "D4", "freq": 293.66 },
+      { "string": 2, "note": "A4", "freq": 440.00 },
+      { "string": 1, "note": "E5", "freq": 659.25 }
+    ]
+  },
+  "viola_arco": {
+    "name": "Viola de Arco (Padrão)",
+    "autoDetect": true,
+    "strings": [
+      { "string": 4, "note": "C3", "freq": 130.81 },
+      { "string": 3, "note": "G3", "freq": 196.00 },
+      { "string": 2, "note": "D4", "freq": 293.66 },
+      { "string": 1, "note": "A4", "freq": 440.00 }
+    ]
+  },
+  "cello": {
+    "name": "Violoncelo (Padrão)",
+    "autoDetect": true,
+    "strings": [
+      { "string": 4, "note": "C2", "freq": 65.41 },
+      { "string": 3, "note": "G2", "freq": 98.00 },
+      { "string": 2, "note": "D3", "freq": 146.83 },
+      { "string": 1, "note": "A3", "freq": 220.00 }
+    ]
+  },
+  "ukulele_standard": {
+    "name": "Ukulele (Soprano/Concert/Tenor - GCEA)",
+    "autoDetect": true,
+    "strings": [
+      { "string": 4, "note": "G4", "freq": 392.00 },
+      { "string": 3, "note": "C4", "freq": 261.63 },
+      { "string": 2, "note": "E4", "freq": 329.63 },
+      { "string": 1, "note": "A4", "freq": 440.00 }
+    ]
+  },
+  "ukulele_low_g": {
+    "name": "Ukulele (Low G - G3 C4 E4 A4)",
+    "autoDetect": true,
+    "strings": [
+      { "string": 4, "note": "G3", "freq": 196.00 },
+      { "string": 3, "note": "C4", "freq": 261.63 },
+      { "string": 2, "note": "E4", "freq": 329.63 },
+      { "string": 1, "note": "A4", "freq": 440.00 }
+    ]
+  },
+  "ukulele_baritone": {
+    "name": "Ukulele Barítono (DGBE)",
+    "autoDetect": true,
+    "strings": [
+      { "string": 4, "note": "D3", "freq": 146.83 },
+      { "string": 3, "note": "G3", "freq": 196.00 },
+      { "string": 2, "note": "B3", "freq": 246.94 },
+      { "string": 1, "note": "E4", "freq": 329.63 }
+    ]
+  },
+  "bass_4": {
+    "name": "Baixo 4 Cordas (Padrão EADG)",
+    "autoDetect": true,
+    "strings": [
+      { "string": 4, "note": "E1", "freq": 41.20 },
+      { "string": 3, "note": "A1", "freq": 55.00 },
+      { "string": 2, "note": "D2", "freq": 73.42 },
+      { "string": 1, "note": "G2", "freq": 98.00 }
+    ]
+  },
+  "bass_4_drop_d": {
+    "name": "Baixo 4 Cordas (Drop D - DADG)",
+    "autoDetect": true,
+    "strings": [
+      { "string": 4, "note": "D1", "freq": 36.71 },
+      { "string": 3, "note": "A1", "freq": 55.00 },
+      { "string": 2, "note": "D2", "freq": 73.42 },
+      { "string": 1, "note": "G2", "freq": 98.00 }
+    ]
+  },
+  "bass_5": {
+    "name": "Baixo 5 Cordas (Padrão BEADG)",
+    "autoDetect": true,
+    "strings": [
+      { "string": 5, "note": "B0", "freq": 30.87 },
+      { "string": 4, "note": "E1", "freq": 41.20 },
+      { "string": 3, "note": "A1", "freq": 55.00 },
+      { "string": 2, "note": "D2", "freq": 73.42 },
+      { "string": 1, "note": "G2", "freq": 98.00 }
+    ]
+  },
+  "bass_6": {
+    "name": "Baixo 6 Cordas (BEADGC)",
+    "autoDetect": true,
+    "strings": [
+      { "string": 6, "note": "B0", "freq": 30.87 },
+      { "string": 5, "note": "E1", "freq": 41.20 },
+      { "string": 4, "note": "A1", "freq": 55.00 },
+      { "string": 3, "note": "D2", "freq": 73.42 },
+      { "string": 2, "note": "G2", "freq": 98.00 },
+      { "string": 1, "note": "C3", "freq": 130.81 }
+    ]
+  },
+  "cavaquinho": {
+    "name": "Cavaquinho (Padrão DGBD)",
+    "autoDetect": true,
+    "strings": [
+      { "string": 4, "note": "D4", "freq": 293.66 },
+      { "string": 3, "note": "G4", "freq": 392.00 },
+      { "string": 2, "note": "B4", "freq": 493.88 },
+      { "string": 1, "note": "D5", "freq": 587.33 }
+    ]
+  },
+  "mandolin": {
+    "name": "Bandolim (Padrão GDAE)",
+    "autoDetect": true,
+    "strings": [
+      { "string": 4, "note": "G3", "freq": 196.00 },
+      { "string": 3, "note": "D4", "freq": 293.66 },
+      { "string": 2, "note": "A4", "freq": 440.00 },
+      { "string": 1, "note": "E5", "freq": 659.25 }
+    ]
+  }
+}
