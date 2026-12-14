@@ -1,5 +1,8 @@
 # 🎸 Afinador Pro — Multi-Instrumentos & Cromático (Web Audio API)
 
+> Demo: https://crud-bmvc.com/music/tuner
+---
+
 Aplicação web interativa de afinador musical de alta precisão desenvolvida em **HTML5, CSS3 e JavaScript puro (Vanilla JS)**, utilizando a **Web Audio API** sem dependências externas.
 
 Projetado para operar no padrão de afinadores profissionais de bancada/pedal, conta com motor DSP de autocorrelação com interpolação parabólica, calibração dinâmica de frequência de referência ($A_4$) e sintetizador integrado de diapasão.
